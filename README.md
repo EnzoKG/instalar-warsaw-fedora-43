@@ -21,9 +21,11 @@ ps -ef | grep warsaw
 ```
 
 Deverá aparecer algo como:
+```text
 root        1835       1  0 09:56 ?        00:00:00 /usr/local/bin/warsaw/core
 user        2612       1  0 09:56 ?        00:00:00 /usr/local/bin/warsaw/core
 user        7220    7181  0 10:07 pts/1    00:00:00 grep --color=auto warsaw
+```
 
 ## 5. Habilite e inicie o serviço Warsaw:
 
